@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markify - Creative Digital Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Markify</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#about">About</a>
+                <a href="#category">Category</a>
+                <a href="#shop">Shop</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact">Contact</a>
+                <a href="#project" class="btn-secondary">Project Inquiry</a>
+                <a href="#buy" class="btn-primary">Buy Template</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>100+ Creatives Available</span>
+                </div>
+                <h1>Empower Your Vision with Creative Digital Solutions</h1>
+                <p>Explore templates, apps, branding assets, and request custom projects meticulously tailored to meet your needs.</p>
+                <button class="btn-primary">Browse Products</button>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-banner.jpg" alt="Creative Solutions Banner" class="hero-banner-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust">
+        <div class="container">
+            <h3>Trusted by Industry Leaders Worldwide</h3>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="category">
+        <div class="container">
+            <h2>Explore Our Categories</h2>
+            <div class="categories-grid">
+                <div class="category-item">
+                    <div class="category-thumb">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h4>Website Creatives</h4>
+                </div>
+                <div class="category-item">
+                    <div class="category-thumb">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>App Creatives</h4>
+                </div>
+                <div class="category-item">
+                    <div class="category-thumb">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Dashboard Creatives</h4>
+                </div>
+                <div class="category-item">
+                    <div class="category-thumb">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h4>Branding Creatives</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="shop">
+        <div class="container">
+            <h2>Explore Our Creatives</h2>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Creatives</button>
+                <button class="filter-btn" data-filter="saas">SaaS</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+                <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-item" data-category="saas">
+                    <div class="product-thumb">
+                        <img src="images/product-advaz.jpg" alt="Advaz Product" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h4>Advaz</h4>
+                        <p class="price">$69</p>
+                        <p class="description">'advaz' is a One-Service marketing solution full branding presentation.</p>
+                        <button class="btn-secondary">View Details</button>
+                    </div>
+                </div>
+                <div class="product-item" data-category="mobile">
+                    <div class="product-thumb">
+                        <img src="images/product-ecommerce.jpg" alt="eCommerce Product" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h4>eCommerce</h4>
+                        <p class="price">$69</p>
+                        <p class="description">Watch Store Mobile App, a modern solution for luxury timepiece enthusiasts.</p>
+                        <button class="btn-secondary">View Details</button>
+                    </div>
+                </div>
+                <div class="product-item" data-category="branding">
+                    <div class="product-thumb">
+                        <img src="images/product-ecycle.jpg" alt="eCycle Product" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h4>eCycle</h4>
+                        <p class="price">$69</p>
+                        <p class="description">eCycle logo is crafted to represent innovation and eco friendly transportation.</p>
+                        <button class="btn-secondary">View Details</button>
+                    </div>
+                </div>
+                <div class="product-item" data-category="dashboard">
+                    <div class="product-thumb">
+                        <img src="images/product-ev-charging.jpg" alt="EV Charging Product" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h4>EV Charging</h4>
+                        <p class="price">$69</p>
+                        <p class="description">ENERG, the ultimate dashboard designed to simplify electric vehicle management.</p>
+                        <button class="btn-secondary">View Details</button>
+                    </div>
+                </div>
+                <div class="product-item" data-category="mobile">
+                    <div class="product-thumb">
+                        <img src="images/product-habit.jpg" alt="Habit Product" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h4>Habit</h4>
+                        <p class="price">$69</p>
+                        <p class="description">Habit Tracker app is designed to help users stay consistent and achieve their goals.</p>
+                        <button class="btn-secondary">View Details</button>
+                    </div>
+                </div>
+                <div class="product-item" data-category="mobile">
+                    <div class="product-thumb">
+                        <img src="images/product-hanwik.jpg" alt="Hanwik Product" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h4>Hanwik</h4>
+                        <p class="price">$69</p>
+                        <p class="description">Hanwik is service provider Mobile App UI/UX Design</p>
+                        <button class="btn-secondary">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2>Pricing Plan</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Pay As You Go</h3>
+                    <p class="pricing-description">Suitable for short-term projects or flexible, cost-conscious needs.</p>
+                    <div class="price">
+                        <span class="price-amount">Depends</span>
+                        <span class="price-period">/Single Creative</span>
+                    </div>
+                    <ul class="features">
+                        <li>No Long-term Commitment.</li>
+                        <li>Pay only for what you use.</li>
+                        <li>Free updates and support</li>
+                        <li>Access to all standard features</li>
+                        <li>Ideal for short-term or smaller projects</li>
+                    </ul>
+                    <button class="btn-secondary">Explore Templates</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Save 20% today!</div>
+                    <h3>Lifetime Deal</h3>
+                    <p class="pricing-description">Ideal for long-term users seeking unlimited access and premium features.</p>
+                    <div class="price">
+                        <span class="price-amount">$999</span>
+                        <span class="price-period">/One-Time Payment</span>
+                    </div>
+                    <ul class="features">
+                        <li>Unlimited access to all features forever</li>
+                        <li>Free lifetime updates</li>
+                        <li>Priority customer support</li>
+                        <li>Exclusive premium tools and resources</li>
+                        <li>Best value for long-term users</li>
+                    </ul>
+                    <button class="btn-primary">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2>Read Our Blog</h2>
+            <div class="blog-grid">
+                <article class="blog-item">
+                    <div class="blog-thumb">
+                        <img src="images/blog-template-website.jpg" alt="Blog Template Website" class="blog-img">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date">January 20, 2025</span>
+                        </div>
+                        <h3>How to Choose the Perfect Template for Your Website</h3>
+                        <p>Finding the right website template can transform your online presence...</p>
+                        <button class="btn-text">View Details</button>
+                    </div>
+                </article>
+                <article class="blog-item">
+                    <div class="blog-thumb">
+                        <img src="images/blog-custom-design.jpg" alt="Blog Custom Design" class="blog-img">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date">January 15, 2025</span>
+                        </div>
+                        <h3>Why Custom Design Projects Are Worth the Investment?</h3>
+                        <p>Investing in custom designs offers unique value, creating tailored solutions that...</p>
+                        <button class="btn-text">View Details</button>
+                    </div>
+                </article>
+                <article class="blog-item">
+                    <div class="blog-thumb">
+                        <img src="images/blog-digital-sales.jpg" alt="Blog Digital Sales" class="blog-img">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date">January 10, 2025</span>
+                        </div>
+                        <h3>Proven Strategies for Maximizing Your Digital Product Sales in 2025</h3>
+                        <p>Explore strategies to increase sales of your digital products, from marketing to...</p>
+                        <button class="btn-text">View Details</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Are you Looking for a Custom Creatives?</h2>
+                <p>Book a 15 min call with us to discuss your custom project.</p>
+                <button class="btn-primary">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>Markify</h3>
+                    </div>
+                    <p>Markify is a dynamic digital marketplace designed to help creatives showcase and sell their unique products</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#category">Category</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#project">Project Inquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#mobile">Mobile</a></li>
+                        <li><a href="#saas">SaaS</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#branding">Branding</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#changelog">Changelog</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Markify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
